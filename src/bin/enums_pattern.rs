@@ -39,7 +39,7 @@ fn main() {
     let u = 2.1;
     match u {
         i32 => println!("Test match with i32"),
-        other => println!("Test match with other {}", other),
+        other => println!("Test match with other {other}"),
     }
 
     let a = 3u8;
@@ -55,6 +55,8 @@ fn main() {
 
     let input = Option::<u8>::None;
     let Some(input_value) = input else {
-        return println!("Input is none");
+        println!("Input is none");
+        return; // "let ... else" impose un return si else
+        // Car input_value peut ne pas être instancié
     };
 }
