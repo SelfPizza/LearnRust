@@ -1,0 +1,7 @@
+cargo new <crate_name> --lib
+
+génère :
+<crate_name>
+├──Cargo.toml
+└──src
+   └──lib.rs
