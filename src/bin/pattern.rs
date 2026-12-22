@@ -14,28 +14,6 @@ enum Coin {
 }
 
 fn main() {
-    let s1 = Scenarios::S1(5);
-    let s2 = Scenarios::S2(5);
-
-    let u = (1, 2.0, String::from("a"));
-    let opt = Option::Some(u);
-
-    let value = match Coin::Gold {
-        Coin::Penny => {
-            println!("Test match with penny!");
-            1
-        }
-        Coin::Nickel => 5,
-        Coin::Dime => 10,
-        Coin::Quarter => 25,
-        other => {
-            println!("No Match !");
-            dbg!(other);
-            0
-        }
-    };
-    println!("value = {}", value);
-
     let u = 2.1;
     match u {
         i32 => println!("Test match with i32"),

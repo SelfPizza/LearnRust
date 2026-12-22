@@ -15,6 +15,11 @@ fn main() {
     println!("new value of y = {y}");
     println!("computedd value of x*y = {}", x * y);
 
+    let i = 12;
+    let mut j = i;
+    j += 9;
+    println!("j = {}", j);
+
     // Input :
     if false {
         println!("Choose an input : ");

@@ -63,4 +63,12 @@ fn main() {
     for r_ in &row {
         println!("{:?}", r_);
     }
+
+    // String, &str, &str[..]
+    let mots: [&str; 3] = ["a", "b", "c"];
+    let letter = mots.get(0);
+    match letter {
+        Some(value) => println!("{value}"),
+        None => (),
+    }
 }
