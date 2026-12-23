@@ -71,4 +71,16 @@ fn main() {
         Some(value) => println!("{value}"),
         None => (),
     }
+
+    let letter = mots
+        .get(3)
+        .copied()
+        .unwrap_or(" ");
+
+    
+    let letter = mots
+        .get(3)
+        .copied()
+        .expect("Error fetching letter");
+
 }
