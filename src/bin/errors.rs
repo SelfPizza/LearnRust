@@ -11,6 +11,10 @@ fn main() {
         panic!("crash and burn")
     }
 
-    let open_hello = File::open("hello.txt");
+    let result_open_hello = File::open("hello.txt");
 
+    let file = match File::open("hello.txt") {
+        Ok(file) => file,
+        Err(err) => panic!("failed to open hello.txt : {err}"),
+    };
 }

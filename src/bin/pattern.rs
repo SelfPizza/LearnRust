@@ -42,4 +42,12 @@ fn main() {
         return; // "let ... else" impose un return si else
         // Car input_value peut ne pas être instancié
     };
+
+    // let input_value = match input {
+    //     Some(value) => value,
+    //     None => 0,
+    // };
+    //
+    // Equivalent à :
+    let input_value = input.unwrap_or(0);
 }
