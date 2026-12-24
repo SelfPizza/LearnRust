@@ -13,6 +13,11 @@ enum Coin {
     Gold,
 }
 
+// enum Option<T> {
+//     Some(T),
+//     None,
+// }
+
 fn main() {
     let u = 2.1;
     match u {
