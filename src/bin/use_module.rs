@@ -5,7 +5,6 @@ mod docstring;
 use learn_rust::my_module_from_lib::nested_module;
 use learn_rust::my_other_module;
 use my_crate::my_crate_module;
-use std::{cmp::Ordering, io};
 
 use rand::{RngExt, rng};
 
