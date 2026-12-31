@@ -8,7 +8,7 @@ my_crate = { path = "my_crate" }
 rand = "0.10.5"
 
 [lints.rust]
-unsafe_code = "deny"
+unsafe_code = "forbid" # Interediction total de bloc unsafe
 
 [lints.clippy]
-unwrap_used = "deny"
+unwrap_used = "deny" # Utilisation de unwrap avec autorisation explicite
